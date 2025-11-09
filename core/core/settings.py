@@ -28,6 +28,7 @@ TOKEN_BOT = env.str('TOKEN_BOT')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = env.bool('DEBUG')
+LOG_LEVEL = env.str('LOG_LEVEL')
 
 ALLOWED_HOSTS = ['*']
 
@@ -40,7 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    
+
     'apps.bot',
     'apps.management',
 ]
